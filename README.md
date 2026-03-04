@@ -1,0 +1,2 @@
+# ToPu_RigPicker_Silhouette
+作成中のblenderのリグピッカー（後はプリセットを作成とUI調整のみ）
